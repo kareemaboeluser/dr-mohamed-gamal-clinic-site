@@ -13,81 +13,9 @@ const OPS = [
 
 const QUALS = [
   { t: 'دكتوراة الجراحة العامة', s: 'جامعة عين شمس' },
-  { t: 'استشاري الجراحة العامة والمناظير والأورام', s: 'التخصص الحالي' },
+  { t: 'استشاري الجراحة العامة والمناظير والأورام', s: 'التخصص' },
   { t: 'مدرس الجراحة العامة', s: 'كلية طب جامعة حلوان' },
 ];
-
-function Plate() {
-  return (
-    <svg className="g-plate-svg" viewBox="0 0 440 600" role="img" aria-labelledby="plate-t plate-d">
-      <title id="plate-t">رسم تخطيطي لمواضع العمليات السبع</title>
-      <desc id="plate-d">
-        رسم تخطيطي لمنطقة الرقبة والصدر والبطن، عليه سبع علامات مرقمة: الغدة الدرقية في الرقبة، الثدي،
-        المرارة أعلى البطن يمينًا، الزائدة أسفل البطن يمينًا، الغدة اللعابية عند زاوية الفك، منطقة
-        الشرج، والمعدة والقولون.
-      </desc>
-
-      <rect className="g-panel" x="6" y="6" width="428" height="588" />
-
-      <g className="g-reg">
-        <path d="M6 24 L6 6 L24 6" />
-        <path d="M416 6 L434 6 L434 24" />
-        <path d="M434 576 L434 594 L416 594" />
-        <path d="M24 594 L6 594 L6 576" />
-      </g>
-
-      <g className="g-fig">
-        <circle cx="220" cy="64" r="34" />
-        <path d="M206 98 L206 142 M234 98 L234 142" />
-        <path d="M206 142 C186 146 168 152 156 164 C138 180 130 210 128 244 C126 282 130 320 134 356 C138 392 140 420 142 446 C166 468 192 478 220 478 C248 478 274 468 298 446 C300 420 302 392 306 356 C310 320 314 282 312 244 C310 210 302 180 284 164 C272 152 254 146 234 142" />
-        <path className="g-fig-soft" d="M168 214 C186 238 254 238 272 214" />
-        <path className="g-fig-soft" d="M158 252 C180 276 260 276 282 252" />
-        <path className="g-fig-soft" d="M150 442 C176 462 264 462 290 442" />
-        <path className="g-fig-soft" d="M220 164 L220 438" />
-      </g>
-
-      <g className="g-organ">
-        <ellipse cx="208" cy="128" rx="8" ry="13" />
-        <ellipse cx="232" cy="128" rx="8" ry="13" />
-        <path d="M208 126 L232 126" />
-        <path d="M252 254 C270 252 280 266 278 282 C276 298 263 306 250 301 C240 297 238 287 243 281" />
-        <path d="M170 306 L170 252 L272 248 L272 306" />
-        <path d="M188 258 C196 262 196 276 188 282 C182 277 182 263 188 258 Z" />
-        <path d="M184 404 C190 412 188 422 182 428" />
-      </g>
-
-      <g className="g-lead">
-        <path d="M258 114 L238 126" />
-        <path d="M300 196 L274 212" />
-        <path d="M158 296 L184 268" />
-        <path d="M156 444 L180 418" />
-        <path d="M172 78 L190 94" />
-        <path d="M220 524 L220 480" />
-        <path d="M294 322 L270 288" />
-      </g>
-
-      <g className="g-mark">
-        {[
-          [1, 268, 108],
-          [2, 306, 192],
-          [3, 146, 302],
-          [4, 144, 450],
-          [5, 160, 70],
-          [6, 220, 540],
-          [7, 300, 330],
-        ].map(([n, x, y]) => (
-          <g key={String(n)}>
-            <circle className="g-mark-ring" cx={x} cy={y} r="17" />
-            <circle className="g-mark-dot" cx={x} cy={y} r="12.5" />
-            <text className="g-mark-n" x={x} y={y + 4} textAnchor="middle">
-              {n}
-            </text>
-          </g>
-        ))}
-      </g>
-    </svg>
-  );
-}
 
 export function App() {
   useEffect(() => {
@@ -130,12 +58,12 @@ export function App() {
       <main>
         <section className="g-hero">
           <div className="g-hero-in">
-            <div className="g-hero-txt">
-              <p className="g-kick">سبع عمليات منشورة</p>
-              <h1 className="g-h1">
-                جراحة عامة
-                <span>ومناظير وأورام</span>
-              </h1>
+            <p className="g-kick">سبع عمليات منشورة</p>
+            <h1 className="g-h1">
+              جراحة عامة
+              <span>ومناظير وأورام</span>
+            </h1>
+            <div className="g-hero-low">
               <p className="g-stand">
                 استئصال الغدة الدرقية، وأورام الثدي، والمرارة بالمنظار، والزائدة الدودية، والغدة
                 اللعابية، والبواسير الشرجية، وأورام المعدة والقولون.
@@ -145,13 +73,6 @@ export function App() {
                 حلوان، ودكتوراة الجراحة العامة من جامعة عين شمس.
               </p>
             </div>
-
-            <figure className="g-plate">
-              <Plate />
-              <figcaption className="g-plate-cap">
-                رسم تخطيطي لمواضع العمليات السبع — ليس صورة تشخيصية.
-              </figcaption>
-            </figure>
           </div>
         </section>
 
@@ -159,7 +80,7 @@ export function App() {
           <div className="g-ops-in">
             <div className="g-ops-head g-rv">
               <h2 className="g-h2">قائمة العمليات</h2>
-              <p className="g-ops-note">الأرقام على الرسم تقابل الأرقام في القائمة.</p>
+              <p className="g-ops-note">سبع عمليات، كما وردت في الموقع القديم للعيادة.</p>
             </div>
 
             <ol className="g-list">
