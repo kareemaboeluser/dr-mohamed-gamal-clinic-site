@@ -1,9 +1,12 @@
-# Credits — demo build 29 (د. محمد جمال)
+# Credits — demo build 22 (د. محمد جمال)
 
 ## Photographs
-- `assets/theatre-*.jpg` — "Laparoscopic operating theatre" (Wikimedia Commons), licensed
-  CC BY-SA 3.0. Source: https://commons.wikimedia.org/wiki/File:Laparoscopic_operating_theatre.jpg
-  Cropped to a wide band, otherwise unretouched. Illustrative only: not the clinic's own theatre.
+- `assets/theatre-*.jpg` — "3348 Operating theater", Sahlgrenska hospital, Gothenburg, 1959,
+  photograph by Vafa / Vardforeanstaltens yrkesskola, from the collections of the Medical History
+  Museum, Gothenburg. Public domain.
+  https://commons.wikimedia.org/wiki/File:3348_Operating_theater.tif
+  Cropped to a 2.4:1 band and resized; no retouching. Illustrative only: not the clinic's own
+  theatre, and the caption on the page says so.
 
 ## Typefaces
 - Amiri (SIL Open Font License 1.1) — display.
