@@ -4,11 +4,11 @@ import theatre from './assets/theatre.jpg';
 const OPS = [
   { n: '01', ar: 'استئصال الغدة الدرقية', site: 'الرقبة', lat: 'THYROID' },
   { n: '02', ar: 'أورام الثدي', site: 'الثدي', lat: 'BREAST' },
-  { n: '03', ar: 'المرارة بالمنظار', site: 'أعلى البطن، يمينًا', lat: 'LAP. CHOLECYSTECTOMY' },
+  { n: '03', ar: 'المرارة بالمنظار', site: 'أعلى البطن، يمينًا', lat: 'LAPAROSCOPIC CHOLECYSTECTOMY' },
   { n: '04', ar: 'الزائدة الدودية', site: 'أسفل البطن، يمينًا', lat: 'APPENDIX' },
   { n: '05', ar: 'الغدة اللعابية', site: 'زاوية الفك', lat: 'SALIVARY' },
   { n: '06', ar: 'البواسير الشرجية', site: 'منطقة الشرج', lat: 'HEMORRHOIDS' },
-  { n: '07', ar: 'أورام المعدة والقولون', site: 'البطن', lat: 'GI ONCOLOGY' },
+  { n: '07', ar: 'أورام المعدة والقولون', site: 'البطن', lat: 'GASTROINTESTINAL ONCOLOGY' },
 ];
 
 const QUALS = [

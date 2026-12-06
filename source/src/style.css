@@ -67,8 +67,8 @@
 .g-row-ar{font-size:clamp(18px,2.1vw,23px);font-weight:600;line-height:1.35}
 .g-row-site{font-size:13px;color:var(--ink2);white-space:nowrap}
 .g-row-lat{
-  font-size:10.5px;font-weight:600;color:var(--ink2);letter-spacing:.14em;text-align:end;
-  text-transform:uppercase;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;
+  font-size:10.5px;font-weight:600;color:var(--ink2);letter-spacing:.1em;text-align:end;
+  text-transform:uppercase;white-space:normal;line-height:1.45;max-width:210px;
 }
 
 /* photo band */
