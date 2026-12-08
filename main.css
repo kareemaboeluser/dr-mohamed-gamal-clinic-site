@@ -5,3 +5,6 @@
 .g-h1{letter-spacing:normal!important}
 .g-h2{letter-spacing:normal!important}
 .g-h3{letter-spacing:normal!important}
+
+/* arabic tracking: elements measured live with non-zero tracking */
+.g-bar-mid{letter-spacing:normal!important}
